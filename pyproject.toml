@@ -1,0 +1,12 @@
+[project]
+name = "img-recog1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.3.1",
+    "python-multipart>=0.0.20",
+    "ultralytics>=8.3.167",
+    "uvicorn>=0.35.0",
+]
